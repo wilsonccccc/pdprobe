@@ -1,6 +1,8 @@
 # pdprobe (`pdprobe` / `pdctl`)
 
 [![raydeoliveira/pdprobe MCP server](https://glama.ai/mcp/servers/raydeoliveira/pdprobe/badges/score.svg)](https://glama.ai/mcp/servers/raydeoliveira/pdprobe)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-raydeoliveira-pdprobe-c6699489/badge.svg)](https://www.tensorblock.co/mcp/servers/github-raydeoliveira-pdprobe-c6699489)
+
 
 > **Product Hub:** [raymonddeoliveira.com/software#pdprobe](https://www.raymonddeoliveira.com/software#pdprobe) · **Buy pdprobe Pro ($29):** [Polar Checkout](https://buy.polar.sh/polar_cl_oS3ab3YwDFdjshc4Fd3dTqa6cGsnJKJyHUnlt2fWdQz?utm_source=github&utm_medium=listing&utm_campaign=pdprobe&utm_content=readme&utm_term=en) · **Verified MCP:** [Glama](https://glama.ai/mcp/servers/raydeoliveira/pdprobe) · **Official MCP Registry:** [io.github.raydeoliveira/pdprobe](https://registry.modelcontextprotocol.io/v0.1/servers?search=raydeoliveira/pdprobe) · **Free Core:** `brew install raydeoliveira/tap/pdprobe`
 
